@@ -1,0 +1,15 @@
+{
+  "name": "javascript-es6-fundamentals",
+  "version": "1.0.0",
+  "main": "assignmnet.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
